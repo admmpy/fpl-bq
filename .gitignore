@@ -1,0 +1,16 @@
+target/
+dbt_packages/
+logs/
+dbt_internal_packages/
+docs/
+.DS_Store
+
+# Environment variables
+.env
+*.env
+*.local
+
+# GCP service account keys - never commit
+*.json
+profiles.yml
+.venv/

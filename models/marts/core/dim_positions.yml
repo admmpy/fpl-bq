@@ -1,0 +1,19 @@
+version: 2
+
+models:
+    - name: dim_positions
+      description: Position dimension table showing position details
+      config:
+        meta:
+          lightdash:
+            hidden: true
+      columns:
+        - name: position_id
+          description: Position identifier (Primary Key)
+          tests:
+            - not_null
+            - unique
+        - name: position_name
+          description: Position name
+          tests:
+            - not_null
